@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdo Dev !! - Web Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md py-4 px-6">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600">Abdo Dev !!</a>
+            <div class="hidden md:flex space-x-8 space-x-reverse">
+                <a href="#portfolio" class="hover:text-indigo-600">Portfolio</a>
+                <a href="#about" class="hover:text-indigo-600">About</a>
+                <a href="#contact" class="hover:text-indigo-600">Contact</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 text-center md:text-right">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Web Developer & Designer</h1>
+                <p class="text-xl mb-8">I create beautiful, functional websites that help businesses grow.</p>
+                <a href="#portfolio" class="bg-indigo-600 hover:bg-indigo-700 text-white py-3 px-6 rounded-lg font-medium transition duration-300">
+                    شوف أعمالي
+                </a>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full bg-indigo-100 overflow-hidden border-4 border-indigo-200 shadow-xl">
+                    <img src="https://huggingface.co/spaces/RHHGBTHSTRGH/undefined/resolve/main/images/530863047_18031047740699800_4991997602766236457_n.jpg" alt="Abdo Dev !!" class="w-full h-full object-cover">
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 bg-white px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">My Projects</h2>
+            
+            <div class="flex justify-center mb-8">
+                <button class="filter-btn active px-4 py-2 mx-2 rounded-lg bg-indigo-600 text-white" data-filter="all">All</button>
+                <button class="filter-btn px-4 py-2 mx-2 rounded-lg bg-gray-200 hover:bg-gray-300" data-filter="web">Web</button>
+                <button class="filter-btn px-4 py-2 mx-2 rounded-lg bg-gray-200 hover:bg-gray-300" data-filter="graphic">Graphic</button>
+</div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="portfolio-item web" data-category="web">
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                        <img src="http://static.photos/technology/600x400/1" alt="Web Project" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">E-commerce Website</h3>
+                            <p class="text-gray-600 mb-4">A modern online store with payment integration.</p>
+                            <button class="view-details-btn text-indigo-600 hover:text-indigo-800 font-medium">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="portfolio-item graphic" data-category="graphic">
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                        <img src="http://static.photos/gaming/600x400/1" alt="Graphic Project" class="w-full h-48 object-cover">
+<div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Gaming Flyer Design</h3>
+                            <p class="text-gray-600 mb-4">E-sports tournament promotional material.</p>
+                            <button class="view-details-btn text-indigo-600 hover:text-indigo-800 font-medium">View Details</button>
+                        </div>
+                    </div>
+                </div>
+</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">About Me</h2>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                    <img src="https://huggingface.co/spaces/RHHGBTHSTRGH/undefined/resolve/main/images/530863047_18031047740699800_4991997602766236457_n.jpg" alt="Abdo Dev !!" class="w-64 h-64 rounded-full object-cover border-4 border-indigo-200 shadow-lg">
+</div>
+                <div class="md:w-2/3 md:pr-8">
+                    <h3 class="text-2xl font-bold mb-4">Hi, I'm Abdo Dev !!</h3>
+                    <p class="text-lg mb-6">
+                        I'm a passionate web developer with 5 years of experience creating digital experiences. 
+                        I specialize in front-end development but also have strong back-end skills.
+                    </p>
+                    
+                    <div class="mb-8">
+                        <h4 class="text-xl font-bold mb-4">My Skills</h4>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span>HTML/CSS</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                    <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span>JavaScript</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                    <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span>UI/UX Design</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                    <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="text-xl font-bold mb-4">Experience</h4>
+                        <div class="space-y-4">
+                            <div class="border-l-4 border-indigo-500 pl-4 py-2">
+                                <h5 class="font-bold">Senior Web Developer</h5>
+                                <p class="text-gray-600">Tech Solutions Inc. | 2026 - Present</p>
+                            </div>
+                            <div class="border-l-4 border-indigo-500 pl-4 py-2">
+                                <h5 class="font-bold">Web Designer</h5>
+                                <p class="text-gray-600">Creative Agency | 2021 - 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-100 px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Get In Touch</h2>
+            
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <form id="contactForm" class="space-y-4" method="POST">
+<div>
+                            <label for="name" class="block mb-2 font-medium">Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2 font-medium">Email</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-2 font-medium">Message</label>
+                            <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                        </div>
+                        <div id="formMessage" class="hidden"></div>
+                        <button type="submit" class="bg-indigo-600 hover:bg-indigo-700 text-white py-3 px-6 rounded-lg font-medium transition duration-300">
+                            <i class="fas fa-paper-plane mr-2"></i> Send Message
+                        </button>
+</form>
+                </div>
+                
+                <div class="md:w-1/2 md:pl-8">
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <h3 class="text-xl font-bold mb-4">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i data-feather="mail" class="mr-4 text-indigo-600"></i>
+                                <span>abdochanour2009@gmail.com</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-feather="instagram" class="mr-4 text-indigo-600"></i>
+                                <span>@chanour_chanour</span>
+                            </div>
+<div class="flex items-center">
+                                <i data-feather="phone" class="mr-4 text-indigo-600"></i>
+                                <span>+212 684408266</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-feather="map-pin" class="mr-4 text-indigo-600"></i>
+                                <span>Casablanca, Morocco</span>
+                            </div>
+                        </div>
+                        
+                        <h3 class="text-xl font-bold mt-8 mb-4">Follow Me</h3>
+                        <div class="flex space-x-4 space-x-reverse">
+                            <a href="#" class="bg-gray-200 hover:bg-gray-300 w-10 h-10 rounded-full flex items-center justify-center">
+                                <i data-feather="github"></i>
+                            </a>
+                            <a href="#" class="bg-gray-200 hover:bg-gray-300 w-10 h-10 rounded-full flex items-center justify-center">
+                                <i data-feather="linkedin"></i>
+                            </a>
+                            <a href="#" class="bg-gray-200 hover:bg-gray-300 w-10 h-10 rounded-full flex items-center justify-center">
+                                <i data-feather="instagram"></i>
+                            </a>
+                            <a href="#" class="bg-gray-200 hover:bg-gray-300 w-10 h-10 rounded-full flex items-center justify-center">
+                                <i data-feather="twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-6">
+        <div class="container mx-auto text-center">
+            <div class="mb-4">
+                <a href="/phpmyadmin" class="bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg inline-flex items-center">
+                    <i class="fas fa-database mr-2"></i> Access phpMyAdmin
+                </a>
+            </div>
+            <p>&copy; 2023 Abdo Dev !!. All rights reserved.</p>
+        </div>
+    </footer>
+<!-- Project Modal -->
+    <div id="project-modal" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-lg max-w-4xl w-full max-h-screen overflow-y-auto">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 id="modal-title" class="text-2xl font-bold">Project Title</h3>
+                    <button id="close-modal" class="text-gray-500 hover:text-gray-700">
+                        <i data-feather="x"></i>
+                    </button>
+                </div>
+                
+                <img id="modal-image" src="" alt="Project" class="w-full h-64 object-cover rounded-lg mb-6">
+                
+                <div id="modal-description" class="mb-6">
+                    <!-- Project description will be inserted here -->
+                </div>
+                
+                <div class="flex justify-end">
+                    <a id="modal-link" href="#" target="_blank" class="bg-indigo-600 hover:bg-indigo-700 text-white py-2 px-4 rounded-lg font-medium transition duration-300">
+                        Visit Project
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        feather.replace();
+        
+        // Check phpMyAdmin status
+        function checkPHPMYAdmin() {
+            fetch('/phpmyadmin')
+                .then(response => {
+                    if (!response.ok) {
+                        document.querySelector('footer a[href="/phpmyadmin"]').classList.add('hidden');
+                    }
+                })
+                .catch(() => {
+                    document.querySelector('footer a[href="/phpmyadmin"]').classList.add('hidden');
+                });
+        }
+        
+        // Run check on page load
+        checkPHPMYAdmin();
+// Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const messageDiv = document.getElementById('formMessage');
+                    const email = 'abdochanour2009@gmail.com';
+                    const subject = 'Message from ' + formData.get('name');
+                    const body = 'Email: ' + formData.get('email') + '\n\nMessage: ' + formData.get('message');
+                    
+                    window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+                    messageDiv.textContent = 'Redirecting to your email client...';
+                    messageDiv.className = 'bg-blue-100 text-blue-700 p-4 rounded-lg';
+                    messageDiv.classList.remove('hidden');
+                    this.reset();
+});
+// Filter projects
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active', 'bg-indigo-600', 'text-white'));
+                this.classList.add('active', 'bg-indigo-600', 'text-white');
+                
+                const filter = this.getAttribute('data-filter');
+                document.querySelectorAll('.portfolio-item').forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Project modal
+        const projects = [
+            {
+                title: "E-commerce Website",
+                image: "http://static.photos/technology/800x600/1",
+                description: "<p>This e-commerce platform was built with React and Node.js, featuring a complete shopping experience with product listings, cart functionality, and secure payment processing.</p><p class='mt-4'>Key features include:</p><ul class='list-disc pl-5 mt-2'><li>User authentication system</li><li>Product search and filtering</li><li>Payment gateway integration</li><li>Admin dashboard</li></ul>",
+                link: "#"
+            },
+            {
+                title: "Gaming Flyer Design",
+                image: "http://static.photos/gaming/800x600/1",
+description: "<p>Professional gaming flyer design for an E-sports tournament, featuring a dark theme with blue accents.</p><p class='mt-4'>The design includes:</p><ul class='list-disc pl-5 mt-2'><li>Dynamic typography layout</li><li>Game character silhouettes</li><li>Tournament details section</li><li>Sponsor integration</li></ul>",
+link: "#"
+            },
+];
+        
+        document.querySelectorAll('.view-details-btn').forEach((btn, index) => {
+            btn.addEventListener('click', function() {
+                const project = projects[index];
+                document.getElementById('modal-title').textContent = project.title;
+                document.getElementById('modal-image').src = project.image;
+                document.getElementById('modal-description').innerHTML = project.description;
+                document.getElementById('modal-link').href = project.link;
+                
+                document.getElementById('project-modal').classList.remove('hidden');
+            });
+        });
+        
+        document.getElementById('close-modal').addEventListener('click', function() {
+            document.getElementById('project-modal').classList.add('hidden');
+        });
+    </script>
+</body>
+</html>
